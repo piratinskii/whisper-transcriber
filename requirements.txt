@@ -1,0 +1,5 @@
+openai-whisper
+streamlit
+yt-dlp
+deep-translator
+torch
